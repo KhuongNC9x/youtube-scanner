@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-29T03:01:08.629Z",
+  "scannedAt": "2026-11-29T12:01:08.858Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,19 +17,9 @@
       "thumbnail": "https://i.ytimg.com/vi/N0M_bGWn2sQ/mqdefault.jpg",
       "publishedAt": "2026-11-24T04:00:10Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 14671,
-      "likeCount": 167,
+      "viewCount": 18255,
+      "likeCount": 202,
       "commentCount": 13
-    },
-    {
-      "videoId": "gYgW44fFQmw",
-      "title": "Tuyệt Thế Thần Y Xuống Núi Các Tiểu Thư Đều Muốn Gả Cho Ta | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/gYgW44fFQmw/mqdefault.jpg",
-      "publishedAt": "2026-11-23T10:00:16Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 11430,
-      "likeCount": 123,
-      "commentCount": 4
     },
     {
       "videoId": "17cEKkXMNK0",
@@ -37,9 +27,19 @@
       "thumbnail": "https://i.ytimg.com/vi/17cEKkXMNK0/mqdefault.jpg",
       "publishedAt": "2026-11-27T10:00:07Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 10997,
-      "likeCount": 169,
+      "viewCount": 14096,
+      "likeCount": 193,
       "commentCount": 6
+    },
+    {
+      "videoId": "gYgW44fFQmw",
+      "title": "Tuyệt Thế Thần Y Xuống Núi Các Tiểu Thư Đều Muốn Gả Cho Ta | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/gYgW44fFQmw/mqdefault.jpg",
+      "publishedAt": "2026-11-23T10:00:16Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 11806,
+      "likeCount": 123,
+      "commentCount": 4
     },
     {
       "videoId": "lxeMhFLNNzo",
@@ -47,19 +47,19 @@
       "thumbnail": "https://i.ytimg.com/vi/lxeMhFLNNzo/mqdefault.jpg",
       "publishedAt": "2026-11-26T05:00:32Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 10746,
-      "likeCount": 198,
-      "commentCount": 17
+      "viewCount": 11686,
+      "likeCount": 205,
+      "commentCount": 18
     },
     {
-      "videoId": "UzmKgPqNFbI",
-      "title": "Full 1-30 | Sinh Tồn Trong Ký Túc Xá Nữ Quỷ | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/UzmKgPqNFbI/mqdefault.jpg",
-      "publishedAt": "2026-11-22T04:00:11Z",
+      "videoId": "1aGYiXeOekA",
+      "title": "Full 1-105 | Siêu Cấp Ông Chủ Cưng Chiều Nhân Viên | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/1aGYiXeOekA/mqdefault.jpg",
+      "publishedAt": "2026-11-25T04:00:19Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 8643,
-      "likeCount": 119,
-      "commentCount": 10
+      "viewCount": 9133,
+      "likeCount": 126,
+      "commentCount": 11
     }
   ]
 }
