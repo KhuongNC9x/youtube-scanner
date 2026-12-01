@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-30T12:01:19.241Z",
+  "scannedAt": "2026-12-01T03:01:11.447Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,9 +17,9 @@
       "thumbnail": "https://i.ytimg.com/vi/N0M_bGWn2sQ/mqdefault.jpg",
       "publishedAt": "2026-11-24T04:00:10Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 21873,
-      "likeCount": 236,
-      "commentCount": 21
+      "viewCount": 23265,
+      "likeCount": 242,
+      "commentCount": 22
     },
     {
       "videoId": "17cEKkXMNK0",
@@ -27,9 +27,9 @@
       "thumbnail": "https://i.ytimg.com/vi/17cEKkXMNK0/mqdefault.jpg",
       "publishedAt": "2026-11-27T10:00:07Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 17188,
-      "likeCount": 222,
-      "commentCount": 8
+      "viewCount": 19098,
+      "likeCount": 235,
+      "commentCount": 9
     },
     {
       "videoId": "JeK1HFdRePA",
@@ -37,19 +37,9 @@
       "thumbnail": "https://i.ytimg.com/vi/JeK1HFdRePA/mqdefault.jpg",
       "publishedAt": "2026-11-29T04:00:18Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 14485,
-      "likeCount": 292,
-      "commentCount": 18
-    },
-    {
-      "videoId": "lxeMhFLNNzo",
-      "title": "Full Mùa 5 | Thức Tỉnh Nghề Nghiệp Kẻ Lừa Đảo, Ta Lừa Cả Thần Linh | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/lxeMhFLNNzo/mqdefault.jpg",
-      "publishedAt": "2026-11-26T05:00:32Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 12798,
-      "likeCount": 208,
-      "commentCount": 19
+      "viewCount": 18496,
+      "likeCount": 331,
+      "commentCount": 21
     },
     {
       "videoId": "Aa8v0tOc7_Q",
@@ -57,9 +47,19 @@
       "thumbnail": "https://i.ytimg.com/vi/Aa8v0tOc7_Q/mqdefault.jpg",
       "publishedAt": "2026-11-29T10:00:04Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 10738,
-      "likeCount": 216,
-      "commentCount": 9
+      "viewCount": 16052,
+      "likeCount": 269,
+      "commentCount": 10
+    },
+    {
+      "videoId": "lxeMhFLNNzo",
+      "title": "Full Mùa 5 | Thức Tỉnh Nghề Nghiệp Kẻ Lừa Đảo, Ta Lừa Cả Thần Linh | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/lxeMhFLNNzo/mqdefault.jpg",
+      "publishedAt": "2026-11-26T05:00:32Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 13279,
+      "likeCount": 211,
+      "commentCount": 19
     }
   ]
 }
