@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-08T03:01:13.380Z",
+  "scannedAt": "2026-12-08T12:01:10.933Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,9 +17,9 @@
       "thumbnail": "https://i.ytimg.com/vi/avH3JkkdOHs/mqdefault.jpg",
       "publishedAt": "2026-12-03T04:00:04Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 22939,
-      "likeCount": 265,
-      "commentCount": 10
+      "viewCount": 24141,
+      "likeCount": 277,
+      "commentCount": 12
     },
     {
       "videoId": "tLgTObvj_2I",
@@ -27,29 +27,9 @@
       "thumbnail": "https://i.ytimg.com/vi/tLgTObvj_2I/mqdefault.jpg",
       "publishedAt": "2026-12-04T04:00:23Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 18332,
-      "likeCount": 352,
+      "viewCount": 18850,
+      "likeCount": 360,
       "commentCount": 13
-    },
-    {
-      "videoId": "nIt3pqAXx5U",
-      "title": "Full 1-55 | Sinh Tồn Trên Đường Cao Tốc Ta Có Hệ Thống Thu Hồi Vạn Vật | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/nIt3pqAXx5U/mqdefault.jpg",
-      "publishedAt": "2026-12-01T10:00:26Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 15849,
-      "likeCount": 163,
-      "commentCount": 8
-    },
-    {
-      "videoId": "9pUfg6K2QnU",
-      "title": "Full 1-70 | Thiếu Chủ Tạp Dịch Mạnh Nhất Tông Môn | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/9pUfg6K2QnU/mqdefault.jpg",
-      "publishedAt": "2026-12-01T04:00:16Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 15765,
-      "likeCount": 149,
-      "commentCount": 6
     },
     {
       "videoId": "7QNewpSm-Do",
@@ -57,9 +37,29 @@
       "thumbnail": "https://i.ytimg.com/vi/7QNewpSm-Do/mqdefault.jpg",
       "publishedAt": "2026-12-06T04:00:15Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 13755,
-      "likeCount": 201,
+      "viewCount": 15162,
+      "likeCount": 215,
       "commentCount": 15
+    },
+    {
+      "videoId": "uxWFkYARhWY",
+      "title": "Full 1-45 | Mạt Thế Tôi Xây Dựng Đế Chế Sinh Hóa Mạnh Nhất | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/uxWFkYARhWY/mqdefault.jpg",
+      "publishedAt": "2026-12-05T10:00:24Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 11664,
+      "likeCount": 198,
+      "commentCount": 14
+    },
+    {
+      "videoId": "9XKmcupsNac",
+      "title": "Full End | Đại Ca Giang Hồ Báo Thù Cho Em Gái | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/9XKmcupsNac/mqdefault.jpg",
+      "publishedAt": "2026-12-07T04:00:38Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 10811,
+      "likeCount": 227,
+      "commentCount": 20
     }
   ]
 }
