@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T03:01:11.812Z",
+  "scannedAt": "2026-12-10T12:01:12.882Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -12,34 +12,14 @@
   ],
   "top5": [
     {
-      "videoId": "avH3JkkdOHs",
-      "title": "Full 16 Giờ | Siêu Cấp Đạo Sĩ Xuống Núi Trấn Áp Vạn Quỷ | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/avH3JkkdOHs/mqdefault.jpg",
-      "publishedAt": "2026-12-03T04:00:04Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 29137,
-      "likeCount": 314,
-      "commentCount": 11
-    },
-    {
       "videoId": "7QNewpSm-Do",
       "title": "Full 9 Giờ | Toàn Dân Sinh Tồn Ta Có Bạo Kích Gấp 100 Lần | Thiết Review",
       "thumbnail": "https://i.ytimg.com/vi/7QNewpSm-Do/mqdefault.jpg",
       "publishedAt": "2026-12-06T04:00:15Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 21239,
-      "likeCount": 265,
+      "viewCount": 22411,
+      "likeCount": 268,
       "commentCount": 16
-    },
-    {
-      "videoId": "tLgTObvj_2I",
-      "title": "Full 12 Giờ | Kinh Dị Hồi Sinh: Ta Hóa Đại Yêu Trấn Áp Vạn Quỷ | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/tLgTObvj_2I/mqdefault.jpg",
-      "publishedAt": "2026-12-04T04:00:23Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 20404,
-      "likeCount": 387,
-      "commentCount": 13
     },
     {
       "videoId": "9XKmcupsNac",
@@ -47,9 +27,29 @@
       "thumbnail": "https://i.ytimg.com/vi/9XKmcupsNac/mqdefault.jpg",
       "publishedAt": "2026-12-07T04:00:38Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 19238,
-      "likeCount": 324,
-      "commentCount": 24
+      "viewCount": 21941,
+      "likeCount": 361,
+      "commentCount": 27
+    },
+    {
+      "videoId": "tLgTObvj_2I",
+      "title": "Full 12 Giờ | Kinh Dị Hồi Sinh: Ta Hóa Đại Yêu Trấn Áp Vạn Quỷ | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/tLgTObvj_2I/mqdefault.jpg",
+      "publishedAt": "2026-12-04T04:00:23Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 20754,
+      "likeCount": 396,
+      "commentCount": 13
+    },
+    {
+      "videoId": "lC1YdVvNfeA",
+      "title": "Full 14,5 Giờ | Siêu Cấp Đạo Sĩ Mạnh Nhất Hồng Hoang | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/lC1YdVvNfeA/mqdefault.jpg",
+      "publishedAt": "2026-12-05T04:00:34Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 13030,
+      "likeCount": 159,
+      "commentCount": 9
     },
     {
       "videoId": "uxWFkYARhWY",
@@ -57,8 +57,8 @@
       "thumbnail": "https://i.ytimg.com/vi/uxWFkYARhWY/mqdefault.jpg",
       "publishedAt": "2026-12-05T10:00:24Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 12622,
-      "likeCount": 209,
+      "viewCount": 12787,
+      "likeCount": 212,
       "commentCount": 12
     }
   ]
