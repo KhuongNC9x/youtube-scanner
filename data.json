@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-11T03:01:09.321Z",
+  "scannedAt": "2026-12-11T12:01:09.903Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,8 +17,8 @@
       "thumbnail": "https://i.ytimg.com/vi/9XKmcupsNac/mqdefault.jpg",
       "publishedAt": "2026-12-07T04:00:38Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 26081,
-      "likeCount": 412,
+      "viewCount": 29635,
+      "likeCount": 474,
       "commentCount": 30
     },
     {
@@ -27,19 +27,9 @@
       "thumbnail": "https://i.ytimg.com/vi/7QNewpSm-Do/mqdefault.jpg",
       "publishedAt": "2026-12-06T04:00:15Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 24267,
-      "likeCount": 284,
-      "commentCount": 17
-    },
-    {
-      "videoId": "tLgTObvj_2I",
-      "title": "Full 12 Giờ | Kinh Dị Hồi Sinh: Ta Hóa Đại Yêu Trấn Áp Vạn Quỷ | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/tLgTObvj_2I/mqdefault.jpg",
-      "publishedAt": "2026-12-04T04:00:23Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 21132,
-      "likeCount": 402,
-      "commentCount": 13
+      "viewCount": 25565,
+      "likeCount": 302,
+      "commentCount": 18
     },
     {
       "videoId": "lC1YdVvNfeA",
@@ -47,9 +37,9 @@
       "thumbnail": "https://i.ytimg.com/vi/lC1YdVvNfeA/mqdefault.jpg",
       "publishedAt": "2026-12-05T04:00:34Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 13601,
-      "likeCount": 163,
-      "commentCount": 9
+      "viewCount": 13996,
+      "likeCount": 166,
+      "commentCount": 10
     },
     {
       "videoId": "uxWFkYARhWY",
@@ -57,9 +47,19 @@
       "thumbnail": "https://i.ytimg.com/vi/uxWFkYARhWY/mqdefault.jpg",
       "publishedAt": "2026-12-05T10:00:24Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 13244,
-      "likeCount": 215,
+      "viewCount": 13459,
+      "likeCount": 219,
       "commentCount": 12
+    },
+    {
+      "videoId": "SOs1XEp0BHA",
+      "title": "Full Version | Tôi Có Vô Hạn Đàn Em Giúp Tôi Thành Ông Trùm Tỷ Phú | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/SOs1XEp0BHA/mqdefault.jpg",
+      "publishedAt": "2026-12-08T04:00:03Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 11897,
+      "likeCount": 144,
+      "commentCount": 6
     }
   ]
 }
