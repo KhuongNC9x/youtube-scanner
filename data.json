@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-14T03:01:09.226Z",
+  "scannedAt": "2026-12-14T12:01:11.590Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -12,23 +12,13 @@
   ],
   "top5": [
     {
-      "videoId": "9XKmcupsNac",
-      "title": "Full End | Đại Ca Giang Hồ Báo Thù Cho Em Gái | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/9XKmcupsNac/mqdefault.jpg",
-      "publishedAt": "2026-12-07T04:00:38Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 53631,
-      "likeCount": 655,
-      "commentCount": 35
-    },
-    {
       "videoId": "SOs1XEp0BHA",
       "title": "Full Version | Tôi Có Vô Hạn Đàn Em Giúp Tôi Thành Ông Trùm Tỷ Phú | Thiết Review",
       "thumbnail": "https://i.ytimg.com/vi/SOs1XEp0BHA/mqdefault.jpg",
       "publishedAt": "2026-12-08T04:00:03Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 18648,
-      "likeCount": 191,
+      "viewCount": 19395,
+      "likeCount": 203,
       "commentCount": 8
     },
     {
@@ -37,19 +27,9 @@
       "thumbnail": "https://i.ytimg.com/vi/5Gd5o-7ytBw/mqdefault.jpg",
       "publishedAt": "2026-12-09T10:00:20Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 13937,
-      "likeCount": 172,
+      "viewCount": 14565,
+      "likeCount": 174,
       "commentCount": 12
-    },
-    {
-      "videoId": "ulK6CN9XpSE",
-      "title": "Full 1-25 | Mạt Thế Ta Là Sứ Giả Của Tà Thần | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/ulK6CN9XpSE/mqdefault.jpg",
-      "publishedAt": "2026-12-07T10:00:18Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 11798,
-      "likeCount": 137,
-      "commentCount": 5
     },
     {
       "videoId": "EEVfgusH7B4",
@@ -57,9 +37,29 @@
       "thumbnail": "https://i.ytimg.com/vi/EEVfgusH7B4/mqdefault.jpg",
       "publishedAt": "2026-12-08T10:00:01Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 11017,
-      "likeCount": 101,
+      "viewCount": 12438,
+      "likeCount": 120,
       "commentCount": 7
+    },
+    {
+      "videoId": "cTpauFBwM9o",
+      "title": "Full 5 Giờ | Đi Bộ Vòng Quanh Thế Giới, Ta Trở Thành Khắc Tinh Tội Phạm | Thiết Review",
+      "thumbnail": "https://i.ytimg.com/vi/cTpauFBwM9o/mqdefault.jpg",
+      "publishedAt": "2026-12-09T04:00:27Z",
+      "channelLabel": "Thiết Review Phim",
+      "viewCount": 9111,
+      "likeCount": 111,
+      "commentCount": 6
+    },
+    {
+      "videoId": "BDLeB0QAL38",
+      "title": "Đoạt Xá Cự Mãng Ngàn Năm, Khởi Đầu Hành Trình Hóa Rồng | Trâu Mặp Review",
+      "thumbnail": "https://i.ytimg.com/vi/BDLeB0QAL38/mqdefault.jpg",
+      "publishedAt": "2026-12-13T08:00:36Z",
+      "channelLabel": "Trauma Preview",
+      "viewCount": 377,
+      "likeCount": 9,
+      "commentCount": 1
     }
   ]
 }
