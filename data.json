@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-16T03:01:09.843Z",
+  "scannedAt": "2026-12-16T12:01:15.890Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -12,34 +12,14 @@
   ],
   "top5": [
     {
-      "videoId": "5Gd5o-7ytBw",
-      "title": "Full Version | Thức Tỉnh Hệ Thống Đạo Tổ Ta Trở Thành Siêu Cấp Thiên Sư | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/5Gd5o-7ytBw/mqdefault.jpg",
-      "publishedAt": "2026-12-09T10:00:20Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 16920,
-      "likeCount": 193,
-      "commentCount": 14
-    },
-    {
-      "videoId": "cTpauFBwM9o",
-      "title": "Full 5 Giờ | Đi Bộ Vòng Quanh Thế Giới, Ta Trở Thành Khắc Tinh Tội Phạm | Thiết Review",
-      "thumbnail": "https://i.ytimg.com/vi/cTpauFBwM9o/mqdefault.jpg",
-      "publishedAt": "2026-12-09T04:00:27Z",
-      "channelLabel": "Thiết Review Phim",
-      "viewCount": 10650,
-      "likeCount": 122,
-      "commentCount": 6
-    },
-    {
       "videoId": "fqUTV14BahM",
       "title": "Hệ Thống Điểm Danh Hàng Ngày: Từ Kẻ Đi Làm Thuê Đến Người Giàu Nhất Thế Giới |Phần 1|Trâu Mặp Review",
       "thumbnail": "https://i.ytimg.com/vi/fqUTV14BahM/mqdefault.jpg",
       "publishedAt": "2026-12-15T13:35:29Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 460,
-      "likeCount": 30,
-      "commentCount": 0
+      "viewCount": 1040,
+      "likeCount": 43,
+      "commentCount": 1
     },
     {
       "videoId": "BDLeB0QAL38",
@@ -47,7 +27,7 @@
       "thumbnail": "https://i.ytimg.com/vi/BDLeB0QAL38/mqdefault.jpg",
       "publishedAt": "2026-12-13T08:00:36Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 426,
+      "viewCount": 431,
       "likeCount": 12,
       "commentCount": 1
     },
@@ -57,9 +37,29 @@
       "thumbnail": "https://i.ytimg.com/vi/LQM1NBfNx0c/mqdefault.jpg",
       "publishedAt": "2026-12-11T10:00:25Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 424,
+      "viewCount": 430,
       "likeCount": 8,
       "commentCount": 0
+    },
+    {
+      "videoId": "wxogX_IXrVo",
+      "title": "Phong Thần Chỉ Là Ván Cờ Chết Chóc, Ta Quyết Không Làm Con Tốt Thí | Trâu Mặp Review",
+      "thumbnail": "https://i.ytimg.com/vi/wxogX_IXrVo/mqdefault.jpg",
+      "publishedAt": "2026-12-13T09:00:04Z",
+      "channelLabel": "Trauma Preview",
+      "viewCount": 397,
+      "likeCount": 9,
+      "commentCount": 0
+    },
+    {
+      "videoId": "ElOwRSY4bm0",
+      "title": "Chưởng Khống Tu La Điện, Tử Sĩ Của Ta Đều Là Đại Đế | Trâu Mặp Review",
+      "thumbnail": "https://i.ytimg.com/vi/ElOwRSY4bm0/mqdefault.jpg",
+      "publishedAt": "2026-12-11T09:00:17Z",
+      "channelLabel": "Trauma Preview",
+      "viewCount": 357,
+      "likeCount": 7,
+      "commentCount": 1
     }
   ]
 }
