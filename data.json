@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-22T12:01:19.047Z",
+  "scannedAt": "2026-12-23T03:01:12.829Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,19 +17,9 @@
       "thumbnail": "https://i.ytimg.com/vi/xq1X_jhGtLg/mqdefault.jpg",
       "publishedAt": "2026-12-19T04:00:14Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 22315,
-      "likeCount": 302,
-      "commentCount": 15
-    },
-    {
-      "videoId": "fqUTV14BahM",
-      "title": "Hệ Thống Điểm Danh Hàng Ngày: Từ Kẻ Đi Làm Thuê Đến Người Giàu Nhất Thế Giới |Phần 1|Trâu Mặp Review",
-      "thumbnail": "https://i.ytimg.com/vi/fqUTV14BahM/mqdefault.jpg",
-      "publishedAt": "2026-12-15T13:35:29Z",
-      "channelLabel": "Trauma Preview",
-      "viewCount": 2058,
-      "likeCount": 65,
-      "commentCount": 4
+      "viewCount": 26362,
+      "likeCount": 326,
+      "commentCount": 21
     },
     {
       "videoId": "4sV42A67K-E",
@@ -37,8 +27,8 @@
       "thumbnail": "https://i.ytimg.com/vi/4sV42A67K-E/mqdefault.jpg",
       "publishedAt": "2026-12-16T11:00:28Z",
       "channelLabel": "Noan Noan Review",
-      "viewCount": 1867,
-      "likeCount": 41,
+      "viewCount": 1938,
+      "likeCount": 43,
       "commentCount": 2
     },
     {
@@ -47,9 +37,9 @@
       "thumbnail": "https://i.ytimg.com/vi/0cvH4dRE6bA/mqdefault.jpg",
       "publishedAt": "2026-12-16T12:30:35Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 673,
+      "viewCount": 676,
       "likeCount": 24,
-      "commentCount": 0
+      "commentCount": 1
     },
     {
       "videoId": "JWO6lM7Q39s",
@@ -57,9 +47,19 @@
       "thumbnail": "https://i.ytimg.com/vi/JWO6lM7Q39s/mqdefault.jpg",
       "publishedAt": "2026-12-17T13:30:17Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 572,
+      "viewCount": 587,
       "likeCount": 17,
       "commentCount": 1
+    },
+    {
+      "videoId": "Dx-F5Ti39iw",
+      "title": "Thức Tỉnh Thiên Phú Cấp SSS, Một Mũi Tên Khiến Cả Thần Giới Chấn Động | Trâu Mặp Review",
+      "thumbnail": "https://i.ytimg.com/vi/Dx-F5Ti39iw/mqdefault.jpg",
+      "publishedAt": "2026-12-17T05:30:31Z",
+      "channelLabel": "Trauma Preview",
+      "viewCount": 290,
+      "likeCount": 7,
+      "commentCount": 0
     }
   ]
 }
