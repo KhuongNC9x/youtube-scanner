@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T03:01:13.317Z",
+  "scannedAt": "2026-12-31T12:01:11.037Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,8 +17,8 @@
       "thumbnail": "https://i.ytimg.com/vi/uHl1DUlbnuw/mqdefault.jpg",
       "publishedAt": "2026-12-26T04:00:19Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 44231,
-      "likeCount": 412,
+      "viewCount": 55137,
+      "likeCount": 457,
       "commentCount": 18
     },
     {
@@ -27,18 +27,8 @@
       "thumbnail": "https://i.ytimg.com/vi/5pl7cabJqhM/mqdefault.jpg",
       "publishedAt": "2026-12-29T03:00:11Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 624,
+      "viewCount": 640,
       "likeCount": 23,
-      "commentCount": 0
-    },
-    {
-      "videoId": "qWqwSOdLC3k",
-      "title": "Khởi Nghiệp Giữa Tận Thế, Tôi Biến Nhà Hàng Thành Một Thành Phố Sinh Tồn | Trâu Mặp Review",
-      "thumbnail": "https://i.ytimg.com/vi/qWqwSOdLC3k/mqdefault.jpg",
-      "publishedAt": "2026-12-29T08:00:36Z",
-      "channelLabel": "Trauma Preview",
-      "viewCount": 161,
-      "likeCount": 5,
       "commentCount": 0
     },
     {
@@ -47,9 +37,19 @@
       "thumbnail": "https://i.ytimg.com/vi/hHdAFrgWcLY/mqdefault.jpg",
       "publishedAt": "2026-12-30T12:10:33Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 156,
+      "viewCount": 194,
       "likeCount": 9,
       "commentCount": 1
+    },
+    {
+      "videoId": "qWqwSOdLC3k",
+      "title": "Khởi Nghiệp Giữa Tận Thế, Tôi Biến Nhà Hàng Thành Một Thành Phố Sinh Tồn | Trâu Mặp Review",
+      "thumbnail": "https://i.ytimg.com/vi/qWqwSOdLC3k/mqdefault.jpg",
+      "publishedAt": "2026-12-29T08:00:36Z",
+      "channelLabel": "Trauma Preview",
+      "viewCount": 165,
+      "likeCount": 5,
+      "commentCount": 0
     },
     {
       "videoId": "v9eSp5Otq-M",
@@ -57,7 +57,7 @@
       "thumbnail": "https://i.ytimg.com/vi/v9eSp5Otq-M/mqdefault.jpg",
       "publishedAt": "2026-12-29T05:00:02Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 140,
+      "viewCount": 142,
       "likeCount": 6,
       "commentCount": 0
     }
