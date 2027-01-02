@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-01T12:01:18.327Z",
+  "scannedAt": "2027-01-02T03:01:05.875Z",
   "days": 7,
   "channels": [
     "Bao Bao VietSub",
@@ -17,9 +17,9 @@
       "thumbnail": "https://i.ytimg.com/vi/uHl1DUlbnuw/mqdefault.jpg",
       "publishedAt": "2026-12-26T04:00:19Z",
       "channelLabel": "Thiết Review Phim",
-      "viewCount": 83616,
-      "likeCount": 558,
-      "commentCount": 21
+      "viewCount": 89061,
+      "likeCount": 589,
+      "commentCount": 22
     },
     {
       "videoId": "5pl7cabJqhM",
@@ -27,8 +27,18 @@
       "thumbnail": "https://i.ytimg.com/vi/5pl7cabJqhM/mqdefault.jpg",
       "publishedAt": "2026-12-29T03:00:11Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 681,
-      "likeCount": 24,
+      "viewCount": 709,
+      "likeCount": 25,
+      "commentCount": 0
+    },
+    {
+      "videoId": "sZvqval1x9I",
+      "title": "Xuyên Không Tu Tiên, Ta Có Thể Nâng Cấp Mọi Công Trình: Động Phủ │ Tập 20-22 │ NoanNoan Review",
+      "thumbnail": "https://i.ytimg.com/vi/sZvqval1x9I/mqdefault.jpg",
+      "publishedAt": "2027-01-01T10:00:17Z",
+      "channelLabel": "Noan Noan Review",
+      "viewCount": 657,
+      "likeCount": 26,
       "commentCount": 0
     },
     {
@@ -37,7 +47,7 @@
       "thumbnail": "https://i.ytimg.com/vi/hHdAFrgWcLY/mqdefault.jpg",
       "publishedAt": "2026-12-30T12:10:33Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 257,
+      "viewCount": 272,
       "likeCount": 9,
       "commentCount": 1
     },
@@ -47,18 +57,8 @@
       "thumbnail": "https://i.ytimg.com/vi/qWqwSOdLC3k/mqdefault.jpg",
       "publishedAt": "2026-12-29T08:00:36Z",
       "channelLabel": "Trauma Preview",
-      "viewCount": 179,
+      "viewCount": 196,
       "likeCount": 6,
-      "commentCount": 0
-    },
-    {
-      "videoId": "ScCleQh0650",
-      "title": "Mở Tiệm Thuốc Để Cứu Mẹ, Vị Khách Đầu Tiên Lại Là Một Tang Thi | Trâu Mặp Review",
-      "thumbnail": "https://i.ytimg.com/vi/ScCleQh0650/mqdefault.jpg",
-      "publishedAt": "2026-12-30T13:00:09Z",
-      "channelLabel": "Trauma Preview",
-      "viewCount": 173,
-      "likeCount": 5,
       "commentCount": 0
     }
   ]
